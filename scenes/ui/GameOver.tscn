@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://debgispv0pnup"]
+
+[ext_resource type="Script" uid="uid://uhwifxjwfm5w" path="res://scripts/game_over.gd" id="1_kp3qx"]
+
+[node name="GameOver" type="CanvasLayer" unique_id=581793897]
+process_mode = 3
+script = ExtResource("1_kp3qx")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=420258361]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1094886774]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1773727781]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=184601530]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="CenterContainer/VBoxContainer" unique_id=581196264]
+layout_mode = 2
+text = "Play Again"

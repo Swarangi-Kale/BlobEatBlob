@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://4opnbupfy0xh"]
+
+[ext_resource type="Script" uid="uid://bpg2rvhhxwbcb" path="res://scripts/npc_blob.gd" id="1_p5gho"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p5gho"]
+radius = 20.0
+
+[node name="NPCBlob" type="Area2D" unique_id=1148539095]
+script = ExtResource("1_p5gho")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1929989020]
+shape = SubResource("CircleShape2D_p5gho")
