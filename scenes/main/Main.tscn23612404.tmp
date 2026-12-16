@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bsogd5nlxfvpo"]
+
+[ext_resource type="Script" uid="uid://dyexqb5yq0uc" path="res://scripts/background.gd" id="1_1rhdn"]
+[ext_resource type="Script" uid="uid://bkxq4hw7d6t68" path="res://scripts/spawner.gd" id="1_nha0i"]
+[ext_resource type="PackedScene" uid="uid://ep55m8ev1xtp" path="res://scenes/player/PlayerBlob.tscn" id="1_u1xfj"]
+[ext_resource type="PackedScene" uid="uid://4opnbupfy0xh" path="res://scenes/npcs/NpcBlob.tscn" id="2_nha0i"]
+[ext_resource type="PackedScene" uid="uid://debgispv0pnup" path="res://scenes/ui/GameOver.tscn" id="4_gyg6b"]
+[ext_resource type="PackedScene" uid="uid://b3o3j4mhflco7" path="res://scenes/ui/HUD.tscn" id="5_dc040"]
+[ext_resource type="Script" uid="uid://cy6sjdhwtnhx1" path="res://scripts/camera_shake.gd" id="7_sjxhf"]
+
+[node name="Main" type="Node2D" unique_id=644204709]
+
+[node name="Background" type="Node2D" parent="." unique_id=1021811148]
+script = ExtResource("1_1rhdn")
+
+[node name="Spawner" type="Node" parent="." unique_id=1755695224 node_paths=PackedStringArray("player")]
+script = ExtResource("1_nha0i")
+npc_scene = ExtResource("2_nha0i")
+player = NodePath("../PlayerBlob")
+
+[node name="PlayerBlob" parent="." unique_id=837604714 instance=ExtResource("1_u1xfj")]
+position = Vector2(306, 120)
+
+[node name="HUD" parent="." unique_id=1532981339 instance=ExtResource("5_dc040")]
+
+[node name="GameOver" parent="." unique_id=581793897 instance=ExtResource("4_gyg6b")]
+
+[node name="Camera" type="Camera2D" parent="." unique_id=929899071]
+anchor_mode = 0
+script = ExtResource("7_sjxhf")
