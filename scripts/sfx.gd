@@ -49,7 +49,7 @@ func _ready() -> void:
 	music.volume_db = MUSIC_DB
 	add_child(music)
 	music.finished.connect(music.play)   # fallback if the WAV loop flag isn't picked up
-	music.play()
+	#music.play()
 
 func _process(delta: float) -> void:
 	combo_left -= delta
