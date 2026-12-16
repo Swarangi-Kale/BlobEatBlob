@@ -13,6 +13,7 @@
 [node name="Main" type="Node2D" unique_id=644204709]
 
 [node name="Background" type="Node2D" parent="." unique_id=1021811148]
+visible = false
 script = ExtResource("1_1rhdn")
 
 [node name="Portals" type="Node2D" parent="." unique_id=17794873]
